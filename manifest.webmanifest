@@ -1,0 +1,11 @@
+{
+  "name": "RouteMark — Proof of Delivery",
+  "short_name": "RouteMark",
+  "description": "Scan the package, capture the signature, close the stop.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#12182B",
+  "theme_color": "#12182B",
+  "orientation": "portrait-primary",
+  "icons": []
+}
