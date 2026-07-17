@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>RouteMark</title>
+  <script>
+    (function () {
+      var path = window.location.pathname;
+      var search = window.location.search || '';
+      var hash = window.location.hash || '';
+      var segments = path.split('/').filter(Boolean);
+      var appRoutes = ['home', 'scan', 'signature', 'summary', 'history'];
+      var first = segments[0] || '';
+      var appBase = appRoutes.indexOf(first) >= 0 ? '/' : '/' + first + '/';
+      sessionStorage.setItem('routemark.redirect-url', path + search + hash);
+      window.location.replace(appBase);
+    })();
+  </script>
+</head>
+<body></body>
+</html>
