@@ -9,9 +9,9 @@
       var search = window.location.search || '';
       var hash = window.location.hash || '';
       var segments = path.split('/').filter(Boolean);
-      var appRoutes = ['home', 'scan', 'signature', 'summary', 'history'];
-      var first = segments[0] || '';
-      var appBase = appRoutes.indexOf(first) >= 0 ? '/' : '/' + first + '/';
+      var REPO_SEGMENT = 'ScannerApp';
+      var idx = segments.indexOf(REPO_SEGMENT);
+      var appBase = idx >= 0 ? '/' + segments.slice(0, idx + 1).join('/') + '/' : '/';
       sessionStorage.setItem('routemark.redirect-url', path + search + hash);
       window.location.replace(appBase);
     })();
