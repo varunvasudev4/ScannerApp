@@ -1,11 +1,26 @@
 {
-  "name": "RouteMark — Proof of Delivery",
+  "id": ".",
+  "name": "RouteMark - Proof of Delivery",
   "short_name": "RouteMark",
   "description": "Scan the package, capture the signature, close the stop.",
   "start_url": ".",
+  "scope": ".",
   "display": "standalone",
   "background_color": "#12182B",
   "theme_color": "#12182B",
   "orientation": "portrait-primary",
-  "icons": []
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }
