@@ -1,7 +1,7 @@
 {
   "id": ".",
-  "name": "RouteMark - Proof of Delivery",
-  "short_name": "RouteMark",
+  "name": "NavGo - Proof of Delivery",
+  "short_name": "NavGo",
   "description": "Scan the package, capture the signature, close the stop.",
   "start_url": ".",
   "scope": ".",
